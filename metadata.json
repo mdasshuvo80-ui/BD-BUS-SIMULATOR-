@@ -1,0 +1,6 @@
+{
+  "name": "BD Bus Simulator",
+  "description": "BD Bus Simulator: Bangladesh Road Journey — Phase 1 Game Core Foundation powered by Safiyan's Creation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
